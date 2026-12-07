@@ -18,9 +18,9 @@ jobs:
         with:
           type: 'zip'
           filename: 'retrotink_infrared.zip'
-          path: './custom_components/retrotink_infrared'
+          directory: './custom_components/retrotink_infrared'
 
       - name: Release
         uses: softprops/action-gh-release@v3
         with:
-          files: retrotink_infrared.zip
+          files: ./custom_components/retrotink_infrared/retrotink_infrared.zip
