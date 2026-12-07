@@ -1,2 +1,1 @@
-# ha-retrotink-infrared
-RetroTINK infrared integration for Home Assistant
+# RetroTINK Infrared Integration for Home Assistant

@@ -1,0 +1,13 @@
+{
+  "domain": "retrotink_infrared",
+  "name": "RetroTINK Infrared",
+  "categories": ["media_entertainment.tv_streaming"],
+  "codeowners": ["@humantree"],
+  "config_flow": true,
+  "connectivity": ["infrared"],
+  "dependencies": ["infrared"],
+  "documentation": "https://github.com/humantree/ha-retrotink-infrared",
+  "integration_type": "device",
+  "iot_class": "assumed_state",
+  "version": "0.1.0"
+}
