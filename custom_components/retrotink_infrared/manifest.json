@@ -8,7 +8,7 @@
   "dependencies": ["infrared"],
   "documentation": "https://github.com/humantree/ha-retrotink-infrared",
   "integration_type": "device",
-  "issue_tracker": "https://github.com/humantree/ha-retrotink-infrared/issues",
   "iot_class": "assumed_state",
+  "issue_tracker": "https://github.com/humantree/ha-retrotink-infrared/issues",
   "version": "0.1.1"
 }
